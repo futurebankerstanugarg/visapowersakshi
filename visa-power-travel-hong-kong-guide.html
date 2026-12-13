@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visa Power Travel Programme – Hong Kong Guide</title>
+  <meta name="description" content="Complete guide for Indian Visa cardholders on Visa Power Travel rewards in Hong Kong, including NFC Tap & Pay bonuses.">
+  <style>
+    :root {
+      --primary: #1a365d;
+      --primary-light: #2c5282;
+      --accent: #3182ce;
+      --bg: #f7fafc;
+      --card: #ffffff;
+      --text: #1a202c;
+      --muted: #4a5568;
+      --border: #e2e8f0;
+      --success: #276749;
+      --warning: #c05621;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+      padding: 0;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 24px 20px 60px;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      color: white;
+      padding: 40px 20px 36px;
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    header h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    header .subtitle {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      font-weight: 400;
+    }
+
+    .validity {
+      display: inline-block;
+      margin-top: 16px;
+      background: rgba(255,255,255,0.15);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+      padding: 28px;
+      margin-bottom: 24px;
+      border: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      color: var(--primary);
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      color: var(--primary-light);
+      margin: 20px 0 10px;
+    }
+
+    p {
+      margin-bottom: 12px;
+      color: var(--muted);
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 20px;
+      font-size: 0.95rem;
+    }
+
+    th, td {
+      padding: 12px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: var(--primary);
+      color: white;
+      font-weight: 600;
+    }
+
+    tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    ul, ol {
+      margin: 12px 0 16px 20px;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .highlight {
+      background: #ebf8ff;
+      border-left: 4px solid var(--accent);
+      padding: 14px 18px;
+      margin: 16px 0;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .highlight p {
+      margin: 0;
+      color: var(--text);
+    }
+
+    .warning-box {
+      background: #fffaf0;
+      border-left: 4px solid var(--warning);
+      padding: 14px 18px;
+      margin: 16px 0;
+      border-radius: 0 8px 8px 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .links a {
+      display: inline-block;
+      margin: 6px 12px 6px 0;
+      padding: 8px 16px;
+      background: #ebf8ff;
+      border-radius: 6px;
+      border: 1px solid #bee3f8;
+    }
+
+    .links a:hover {
+      background: #bee3f8;
+      text-decoration: none;
+    }
+
+    .recommendation {
+      background: linear-gradient(135deg, #ebf8ff 0%, #e6fffa 100%);
+      border: 1px solid #bee3f8;
+      border-radius: 12px;
+      padding: 22px;
+      margin: 24px 0;
+    }
+
+    .recommendation h2 {
+      border-bottom: none;
+      margin-bottom: 10px;
+      color: var(--primary);
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 20px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+      margin-top: 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .badge-yes {
+      background: #c6f6d5;
+      color: var(--success);
+    }
+
+    .badge-no {
+      background: #fed7d7;
+      color: #c53030;
+    }
+
+    .badge-maybe {
+      background: #feebc8;
+      color: var(--warning);
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.4rem;
+      }
+      .card {
+        padding: 20px 16px;
+      }
+      th, td {
+        padding: 10px 10px;
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>VISA POWER TRAVEL PROGRAMME</h1>
+    <div class="subtitle">Hong Kong Guide for Indian Visa Cardholders</div>
+    <div class="validity">Valid until 31 January 2027</div>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <p>
+        The Visa Power Travel programme offers additional rewards to eligible 
+        <strong>Indian-issued Visa cardholders</strong> for international spending. 
+        <strong>Hong Kong is included</strong> in the eligible international destinations.
+      </p>
+      <p>
+        <strong>Campaign validity:</strong> Until 31 January 2027, subject to programme terms and reward availability.
+      </p>
+    </div>
+
+    <!-- 1. Rewards -->
+    <div class="card">
+      <h2>1. Rewards Available</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Activity</th>
+            <th>Reward</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Eligible international offline spending</td>
+            <td><strong>0.5%</strong></td>
+          </tr>
+          <tr>
+            <td>Qualifying mobile NFC Tap &amp; Pay</td>
+            <td><strong>Additional 10%</strong></td>
+          </tr>
+          <tr>
+            <td>Jetsetter milestone</td>
+            <td><strong>₹10,000 bonus</strong></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Jetsetter bonus conditions</h3>
+      <ul>
+        <li>Complete at least <strong>20 eligible international purchase transactions</strong></li>
+        <li>Total eligible spending must be at least <strong>₹1,00,000</strong></li>
+        <li>This is a <strong>one-time</strong> milestone reward</li>
+      </ul>
+    </div>
+
+    <!-- 2. How to Participate -->
+    <div class="card">
+      <h2>2. How to Participate</h2>
+      <ol>
+        <li>Visit <a href="https://www.visapowertravel.com/" target="_blank" rel="noopener">https://www.visapowertravel.com/</a></li>
+        <li>Register your eligible Indian-issued Visa card</li>
+        <li>Complete the card verification process</li>
+        <li>Add your registered Visa card to a supported mobile payment wallet</li>
+        <li>Use the registered card for eligible international purchases</li>
+      </ol>
+    </div>
+
+    <!-- 3. Tap & Pay -->
+    <div class="card">
+      <h2>3. How to Earn the Additional 10% Tap &amp; Pay Reward</h2>
+      
+      <div class="highlight">
+        <p><strong>This is the important part!</strong> The additional reward is intended for NFC contactless payments made through supported mobile wallets.</p>
+      </div>
+
+      <h3>Supported wallet options</h3>
+      <ul>
+        <li>Google Pay</li>
+        <li>Apple Pay</li>
+        <li>Samsung Pay</li>
+        <li>CRED</li>
+        <li>PhonePe</li>
+      </ul>
+
+      <h3>How to pay in Hong Kong</h3>
+      <ol>
+        <li>Add your eligible Visa card to Google Pay or another supported wallet</li>
+        <li>Enable NFC on your phone</li>
+        <li>Visit a merchant accepting contactless Visa payments</li>
+        <li>Select your registered Visa card in the wallet</li>
+        <li>Unlock / authenticate your phone</li>
+        <li>Tap your phone against the POS terminal</li>
+        <li>Wait for payment confirmation</li>
+      </ol>
+    </div>
+
+    <!-- 4. Which transactions qualify -->
+    <div class="card">
+      <h2>4. Which Transactions Qualify?</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Payment Method</th>
+            <th>Additional 10%</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Google Pay NFC Tap &amp; Pay</td>
+            <td><span class="badge badge-maybe">Potentially eligible</span></td>
+          </tr>
+          <tr>
+            <td>Apple Pay NFC</td>
+            <td><span class="badge badge-maybe">Potentially eligible</span></td>
+          </tr>
+          <tr>
+            <td>Samsung Pay NFC</td>
+            <td><span class="badge badge-maybe">Potentially eligible</span></td>
+          </tr>
+          <tr>
+            <td>CRED NFC</td>
+            <td><span class="badge badge-maybe">Potentially eligible</span></td>
+          </tr>
+          <tr>
+            <td>Physical Visa card tap</td>
+            <td><span class="badge badge-no">No additional wallet bonus</span></td>
+          </tr>
+          <tr>
+            <td>UPI QR payment</td>
+            <td><span class="badge badge-no">Not eligible</span></td>
+          </tr>
+          <tr>
+            <td>Online / app payments</td>
+            <td><span class="badge badge-no">Not eligible</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>The regular <strong>0.5%</strong> reward is separate and applies to eligible overseas spending.</p>
+    </div>
+
+    <!-- 5. Important things -->
+    <div class="card">
+      <h2>5. Important Things to Remember</h2>
+      <ul>
+        <li>Register your card <strong>before</strong> making transactions</li>
+        <li>Your card must be eligible under the programme</li>
+        <li>Commercial, business and corporate cards are <strong>excluded</strong></li>
+        <li>Maximum rewards are capped at <strong>₹50,000</strong> per eligible card</li>
+        <li>Rewards are redeemable through the portal as <strong>Amazon</strong> or <strong>Air India</strong> e-gift vouchers</li>
+        <li>The Jetsetter milestone is separate from the additional Tap &amp; Pay reward</li>
+        <li>Transactions may take time to reflect on the portal</li>
+      </ul>
+    </div>
+
+    <!-- 6. Google Pay clarification -->
+    <div class="card">
+      <h2>6. Important Google Pay Clarification for Hong Kong</h2>
+      <p>
+        Google Pay supports NFC Tap &amp; Pay internationally, including in Hong Kong. 
+        However, the ability to add an Indian-issued Visa card depends on the issuing bank and card variant.
+      </p>
+      <div class="warning-box">
+        <p>
+          Simply having Google Pay installed is <strong>not sufficient</strong>. 
+          The Visa card must successfully be added to the wallet and used for an actual NFC card transaction.
+        </p>
+      </div>
+      <p>
+        Google Pay UPI functionality in India is <strong>not the same</strong> as international NFC Visa payments.
+      </p>
+    </div>
+
+    <!-- 7. Official links -->
+    <div class="card">
+      <h2>7. Official Links</h2>
+      <div class="links">
+        <a href="https://www.visapowertravel.com/" target="_blank" rel="noopener">Visa Power Travel Registration</a>
+        <a href="https://www.visa.co.in/" target="_blank" rel="noopener">Visa India</a>
+      </div>
+    </div>
+
+    <!-- Recommendation -->
+    <div class="recommendation">
+      <h2>Recommendation</h2>
+      <p>
+        Register the card before travelling, verify that it can be added to Google Pay, 
+        and use phone-based NFC payments at Hong Kong merchants to pursue the additional 10% reward. 
+        Carry the physical card as a backup.
+      </p>
+    </div>
+
+    <footer>
+      <p>
+        <strong>Note:</strong> This is a practical summary. Final eligibility and reward calculations 
+        are governed by the official Visa programme terms and transaction validation. 
+        Always verify details on the official website before travelling.
+      </p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
